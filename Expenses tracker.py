@@ -6,7 +6,6 @@ category=st.selectbox("category",
 )
 amount=st.number_input("amount($)",
 min_value=0.0,step=10.0)
-description=
 st.text_input("description")
 if st.button("add expense"):
 if amount>0:
