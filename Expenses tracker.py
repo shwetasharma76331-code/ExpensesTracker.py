@@ -1,6 +1,4 @@
 st.title("expense tracker")
-if "expenses" not in
-st.session_state:
 st.session_state.expenses=[]
 date=st.date_input("date")
 category=st.selectbox("category",
